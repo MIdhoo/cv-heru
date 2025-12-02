@@ -1,0 +1,256 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  color: #111827;
+  line-height: 1.6;
+  padding: 24px;
+}
+
+.cv-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px 28px 32px;
+  box-shadow:
+    0 18px 45px rgba(15, 23, 42, 0.12),
+    0 0 0 1px rgba(148, 163, 184, 0.12);
+}
+
+/* Header */
+
+.cv-header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.avatar-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 20%, #38bdf8, #1d4ed8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f9fafb;
+  font-size: 32px;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(15, 23, 42, 0.7);
+}
+
+.cv-header h1 {
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.cv-title {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #6b7280;
+}
+
+.cv-location {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Section */
+
+.cv-section {
+  margin-bottom: 22px;
+}
+
+.cv-section:last-of-type {
+  margin-bottom: 8px;
+}
+
+.cv-section h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #111827;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.cv-section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 42px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1d4ed8, #38bdf8);
+}
+
+/* Data pribadi */
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px 24px;
+  margin-top: 8px;
+}
+
+.cv-field .label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #9ca3af;
+  display: block;
+}
+
+.cv-field .value {
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Timeline pendidikan */
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  margin-top: 10px;
+}
+
+.timeline-year {
+  font-weight: 600;
+  font-size: 13px;
+  color: #1d4ed8;
+}
+
+.timeline-content h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.timeline-content p {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* Pengalaman kerja */
+
+.experience-item {
+  border-radius: 12px;
+  border: 1px dashed #d1d5db;
+  padding: 12px 12px;
+  background: #f9fafb;
+}
+
+.experience-item h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.experience-role {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.experience-item ul {
+  padding-left: 16px;
+}
+
+.experience-item li {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Skill */
+
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.skill-badge {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* List organisasi */
+
+.list-dash {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.list-dash li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.list-dash li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #9ca3af;
+}
+
+/* Footer */
+
+.cv-footer {
+  border-top: 1px solid #e5e7eb;
+  margin-top: 16px;
+  padding-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Responsif */
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .cv-container {
+    padding: 20px 16px 22px;
+  }
+
+  .cv-header {
+    align-items: flex-start;
+  }
+
+  .avatar-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 26px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+  }
+}
